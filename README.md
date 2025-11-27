@@ -1,4 +1,5 @@
-# Título do Projeto
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/yI2ip9hY)
+# Solo Forte
 
 `CURSO: Sistemas de Informação`
 
@@ -6,18 +7,19 @@
 
 `Eixo: 5`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O projeto Solo Forte Agropecuária visa estruturar uma solução da arquitetura da rede para uma empresa fictícia de pequeno a médio porte chamada Solo Forte, que possui uma sede e duas filiais localizadas em Minas Gerais, e é responsável por fornecer fertilizantes para o mercado. Com isso, o principal objetivo do trabalho é resolver a dor da empresa de construir um sistema de rede que lhe permita ter uma comunicação segura, performática e escalável com seus clientes e fornecedores(stakeholders). Para isso, é apresentada uma solução com uma arquitetura de rede que possa tenha um quesito interoperabilidade eficiente e agilize os processos da empresa Solo Forte, alinhado com os requisitos levantados.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
+* Bruno Alfeu Mendes de Araujo
+* Gabriel Amâncio de Oliveira
+* Guilherme de Souza Mendonça Silva
+* Isaac Samuel de Carvalho 
+* Matheus Godinho Blaselbauer
+* Yan Guimarães Martins
 
 ## Orientador
 
-* Nome completo do professor 1
+* Fabio Leandro Rodrigues Cordeiro
 
 
